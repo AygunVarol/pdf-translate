@@ -1,0 +1,43 @@
+[project]
+name = "aygun-pdf-nextle"
+version = "2.7.1"
+description = "Latex PDF Translator"
+authors = [
+    { name = "awwaawwa", email = "aw@funstory.ai" },
+    { name = "Byaidu", email = "byaidux@gmail.com" }
+]
+maintainers = [
+    { name = "awwaawwa", email = "aw@funstory.ai" }
+]
+license = "AGPL-3.0"
+readme = "README.md"
+requires-python = ">=3.10,<3.14"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "babeldoc>=0.5.20,<0.6.0",
+    "pymupdf<1.25.3",
+    "numpy",
+    "fontTools",
+    "tqdm",
+    "ollama",
+    "tenacity",
+    "rich",
+    "pydantic>=2.10.6",
+    "tomlkit",
+    "peewee>=3.17.8",
+    "pytesseract",
+    "Pillow",
+]
+
+[project.urls]
+Homepage = "https://github.com/PDFMathTranslate/PDFMathTranslate-next"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project.scripts]
+aygun-pdf-nextle = "pdf2zh_next.main:cli"
